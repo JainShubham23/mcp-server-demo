@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shipment Tracker MCP · Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">MCP server · dummy data</p>
+      <h1>Shipment Tracker</h1>
+      <p class="meta" id="meta"></p>
+    </div>
+    <nav class="roles" id="roles" aria-label="Choose a role"></nav>
+  </header>
+
+  <main id="app">
+    <section class="reach" id="reach"></section>
+    <section class="kpis" id="kpis"></section>
+    <section>
+      <h2>Data sources</h2>
+      <div class="sources" id="sources"></div>
+    </section>
+    <div class="grid">
+      <section class="span-2" id="shipments"></section>
+      <section id="carriers"></section>
+      <section id="contracts"></section>
+      <section id="sops"></section>
+      <section id="live"></section>
+    </div>
+    <section>
+      <h2>Tool calls for this role</h2>
+      <p class="hint">Every call the assistant makes goes through the access check before it reads data.</p>
+      <div class="log" id="log"></div>
+    </section>
+  </main>
+
+  <footer>
+    Regenerate with <code>python dashboard/build_dashboard.py</code>. All values come from the MCP server's responses.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

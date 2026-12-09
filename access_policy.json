@@ -1,0 +1,8 @@
+{
+  "_note": "Which data sources each role may read. An unset TRACKER_ROLE defaults to guest. An unknown role gets no sources.",
+  "roles": {
+    "ops": ["shipments_tms", "carriers_csv", "contracts_db", "sop_docs", "live_api"],
+    "partner": ["shipments_tms", "carriers_csv", "sop_docs"],
+    "guest": ["sop_docs"]
+  }
+}
